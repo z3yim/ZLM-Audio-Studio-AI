@@ -1,2 +1,160 @@
-# ZLM-Audio-Studio-AI
-Professional AI Audio Workstation
+<div align="center">
+
+<img src="docs/assets/app-icon.png" width="112" alt="ZLM Audio Studio AI icon">
+
+# ZLM Audio Studio AI
+
+**A multi-track audio studio for Windows with local AI stem separation and real-time effects.**
+
+<p dir="rtl" lang="ar"><b>استوديو صوتي متعدد المسارات لنظام Windows، مع فصل مصادر الصوت بالذكاء الاصطناعي على جهازك ومؤثرات لحظية.</b></p>
+
+[![Version](https://img.shields.io/github/v/release/z3yim/ZLM-Audio-Studio-AI?style=flat-square&label=version&color=0E7C86)](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/latest)
+[![License](https://img.shields.io/badge/license-%C2%A9_ZLM_Software-555555?style=flat-square)](#license)
+[![Windows](https://img.shields.io/badge/Windows-10_%7C_11_x64-0078D4?style=flat-square&logo=windows&logoColor=white)](#requirements)
+[![Updates](https://img.shields.io/badge/updates-signed_%2B_SHA--256-2EA44F?style=flat-square)](#security)
+
+[![Download for Windows](https://img.shields.io/badge/%E2%AC%87_Download_for_Windows-0.6.2-0E7C86?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/download/v0.6.2/ZLM_Audio_Studio_AI_Setup_v0.6.2.exe)
+
+[English](#english) · [العربية](#arabic) · [Security](#security)
+
+</div>
+
+---
+
+<a id="english"></a>
+
+## English
+
+### Overview
+ZLM Audio Studio AI is a local, non-destructive audio editor. Import audio or video, separate vocals and
+instruments with AI models that run on your own PC, mix with real-time effects and export with 11 profiles.
+Nothing is uploaded to any server.
+
+### Features
+
+| Feature | What it does |
+|---|---|
+| **Multi-track editing** | Split, trim, move between tracks, ripple delete, duplicate, snap, 30-step undo. Select many clips with the mouse and move, copy, group or split them together. |
+| **AI stem separation** | MDX-Net, BS-RoFormer, Mel-Band RoFormer, Ultra (two-model blend), Demucs FT (4 stems) and Demucs (6 stems), locally on an NVIDIA GPU or the CPU. |
+| **AI clean-up** | Vocal de-reverb, vocal denoise, lead / backing vocal split, crowd removal. |
+| **Real-time mixing** | Per clip: gain, pan, bass, treble, 10-band EQ, compressor, fades. Master gain and peak limiter. Changes are heard while playing. |
+| **Advanced FX** | 3-band parametric EQ, noise gate, rhythmic gate, stutter, delay, room reverb, spectrum analyser. |
+| **Export** | WAV 16/24/32-float, FLAC, MP3, AAC, ALAC, AIFF, OGG and Opus, 44.1–192 kHz: the full mix, a clip, a track or every clip. |
+| **Projects and recovery** | `.zlmaudio` projects that relink moved files, auto-save every 15 seconds and session recovery. |
+| **Interface** | Arabic and English, dark and light, Windows display scaling. |
+| **Safe updates** | Signed in-app updates with automatic rollback if a new version fails to start. |
+
+### ⬇️ Install (new users)
+1. Download **ZLM_Audio_Studio_AI_Setup_v0.6.2.exe** with the button above.
+2. Run it. The setup downloads the components the studio needs (audio engine and libraries), so keep the
+   internet connected. AI models are downloaded the first time you use each one.
+3. The setup is not code-signed yet, so Windows SmartScreen or your antivirus may ask before it runs. Check
+   its SHA-256 (see [Security](#security)) rather than turning your protection off.
+
+### 🔄 Update (existing users)
+- In the app: **Help › Check for updates**, then accept the new version.
+- Your projects, settings, AI models and libraries are kept, and the previous version stays as a backup for
+  automatic rollback. No reinstall is needed.
+
+<a id="requirements"></a>
+
+### 📋 Requirements
+
+| | |
+|---|---|
+| **System** | Windows 10 or 11, 64-bit |
+| **AI separation** | NVIDIA GPU with CUDA recommended; the CPU works, more slowly |
+| **Disk** | several GB for the audio engine, libraries and AI models |
+| **Network** | needed for installation, model downloads and update checks; editing works offline |
+
+### Privacy
+- All audio processing, AI included, runs on your PC; no audio is uploaded.
+- No account and no telemetry.
+- The network is used only for installation, the model downloads you start and update checks.
+
+<a id="license"></a>
+
+### ⚖️ License and credits
+- **ZLM Audio Studio AI:** © 2026 ZLM Software. All rights reserved.
+- **Third-party components:** stem separation uses [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator)
+  and models from the Ultimate Vocal Remover community, under their own licences. FFmpeg, Python, PySide6 and
+  PyTorch are used under their own licences.
+
+---
+
+<div dir="rtl" lang="ar">
+
+<a id="arabic"></a>
+
+## العربية
+
+### نظرة عامة
+ZLM Audio Studio AI محرر صوتي يعمل على جهازك دون أن يغيّر ملفاتك الأصلية. تستورد الصوت أو الفيديو، وتفصل الغناء
+عن الآلات بنماذج ذكاء اصطناعي تعمل محليًا، وتمزج بمؤثرات لحظية، ثم تصدّر بأحد عشر ملف تعريف. لا يُرفع أي صوت إلى أي خادم.
+
+### المميزات
+
+| الميزة | ما تقدمه |
+|---|---|
+| **تحرير متعدد المسارات** | تقسيم وقص ونقل بين المسارات وحذف مع إغلاق الفراغ وتكرار ومحاذاة وتراجع حتى 30 خطوة. تحديد عدة مقاطع بالماوس ونقلها أو نسخها أو تجميعها أو تقسيمها معًا. |
+| **فصل المصادر بالذكاء الاصطناعي** | نماذج MDX-Net وBS-RoFormer وMel-Band RoFormer وUltra وDemucs FT بأربعة مسارات وDemucs بستة مسارات، على كرت NVIDIA أو على المعالج. |
+| **تنظيف الصوت** | إزالة صدى الغناء وتقليل ضوضائه، وفصل الغناء الرئيسي عن المساند، وفصل صوت الجمهور. |
+| **مكساج لحظي** | لكل مقطع: مستوى الصوت والتوزيع والجهير والحدة ومعادل بعشرة نطاقات وكومبريسور وتلاشٍ. ومستوى رئيسي ومحدِّد للذروة. التعديلات تُسمع أثناء التشغيل. |
+| **مؤثرات متقدمة** | معادل بارامتري بثلاثة نطاقات وبوابة ضوضاء وبوابة إيقاعية وتقطيع وصدى وتردد غرفة ومحلل طيف. |
+| **التصدير** | أحد عشر ملف تعريف بين WAV وFLAC وMP3 وAAC وALAC وAIFF وOGG وOpus، من 44.1 حتى 192 كيلوهرتز: المكساج كاملًا أو مقطع أو مسار أو كل مقطع منفردًا. |
+| **المشاريع والاستعادة** | ملفات مشاريع `.zlmaudio` تعيد ربط الملفات المنقولة، وحفظ تلقائي كل 15 ثانية، واستعادة الجلسة. |
+| **الواجهة** | عربية وإنجليزية، داكنة وفاتحة، وتدعم تكبير شاشة Windows. |
+| **تحديثات آمنة** | تحديثات موقّعة من داخل التطبيق، مع رجوع تلقائي إذا لم يعمل الإصدار الجديد. |
+
+### ⬇️ التثبيت للمستخدم الجديد
+1. نزّل الملف **ZLM_Audio_Studio_AI_Setup_v0.6.2.exe** من زر التنزيل أعلاه.
+2. شغّله. ينزّل المثبت المكونات التي يحتاجها الاستوديو من محرك صوت ومكتبات، فأبقِ الإنترنت متصلًا. أما نماذج الذكاء الاصطناعي فتُنزَّل عند أول استخدام لكل نموذج.
+3. المثبت غير موقّع رقميًا حتى الآن، لذلك قد يطلب SmartScreen أو برنامج الحماية تأكيدًا قبل تشغيله. طابق بصمته في [قسم الأمان](#security) بدل تعطيل الحماية.
+
+### 🔄 التحديث للمستخدم الحالي
+- من داخل التطبيق: **Help ‹ Check for updates** ثم وافق على الإصدار الجديد.
+- تبقى مشاريعك وإعداداتك ونماذج الذكاء الاصطناعي والمكتبات كما هي، ويبقى الإصدار السابق نسخةً احتياطية للرجوع التلقائي. لا حاجة لإعادة التثبيت.
+
+### 📋 المتطلبات
+
+| | |
+|---|---|
+| **النظام** | ويندوز 10 أو 11 بنظام 64 بت |
+| **فصل المصادر** | يُفضَّل كرت NVIDIA يدعم CUDA، ويعمل على المعالج بسرعة أقل |
+| **المساحة** | عدة غيغابايت لمحرك الصوت والمكتبات والنماذج |
+| **الإنترنت** | للتثبيت وتنزيل النماذج والتحقق من التحديثات، والتحرير يعمل دون اتصال |
+
+### الخصوصية
+- كل معالجة الصوت، ومنها الذكاء الاصطناعي، تتم على جهازك، ولا يُرفع أي صوت.
+- لا حساب ولا قياس استخدام.
+- يُستخدم الإنترنت فقط للتثبيت وتنزيل النماذج التي تطلبها والتحقق من التحديثات.
+
+### ⚖️ الترخيص والحقوق
+- **ZLM Audio Studio AI:** جميع الحقوق محفوظة لـ ZLM Software ‏© 2026.
+- **المكونات الخارجية:** يعتمد فصل المصادر على مكتبة python-audio-separator ونماذج مجتمع Ultimate Vocal Remover، ولكلٍّ منها ترخيصه. وتُستخدم FFmpeg وPython وPySide6 وPyTorch وفق تراخيصها.
+
+</div>
+
+---
+
+<a id="security"></a>
+
+## 🛡️ Security and verification
+
+- **Signed updates:** every update file has a `.zlmsig` publisher signature (ECDSA P-256, key `zlm-update-2026-01`).
+  The in-app updater installs an update only if the signature and the SHA-256 match.
+- **AI models** are checked against their known SHA-256 when downloaded, before they replace any file.
+- **Check a download yourself:** compare the result with the `.sha256` file attached to the release.
+  ```powershell
+  Get-FileHash .\ZLM_Audio_Studio_AI_Setup_v0.6.2.exe -Algorithm SHA256
+  ```
+- **Report a vulnerability privately:** see the [security policy](https://github.com/z3yim/.github/blob/main/SECURITY.md).
+
+<div dir="rtl" lang="ar">
+
+- **تحديثات موقّعة:** لكل ملف تحديث توقيع ناشر `.zlmsig`، ولا يثبّت المحدِّث أي تحديث إلا إذا طابق التوقيع وبصمة SHA-256.
+- **نماذج الذكاء الاصطناعي** تُفحص ببصمتها المعروفة عند تنزيلها، قبل أن تحلّ محل أي ملف.
+- **للتحقق بنفسك:** شغّل الأمر أعلاه في PowerShell، وطابق النتيجة مع ملف `.sha256` المرفق بالإصدار.
+- **للإبلاغ عن ثغرة بشكل خاص:** راجع [سياسة الأمان](https://github.com/z3yim/.github/blob/main/SECURITY.md).
+
+</div>
