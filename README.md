@@ -13,7 +13,7 @@
 [![Windows](https://img.shields.io/badge/Windows-10_%7C_11_x64-0078D4?style=flat-square&logo=windows&logoColor=white)](#requirements)
 [![Updates](https://img.shields.io/badge/updates-signed_%2B_SHA--256-2EA44F?style=flat-square)](#security)
 
-[![Download for Windows](https://img.shields.io/badge/%E2%AC%87_Download_for_Windows-0.6.2-0E7C86?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/download/v0.6.2/ZLM_Audio_Studio_AI_Setup_v0.6.2.exe)
+[![Download for Windows](https://img.shields.io/badge/%E2%AC%87_Download_for_Windows-0.6.2-0A5C63?style=for-the-badge&logo=windows&logoColor=white&labelColor=0E7C86)](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/download/v0.6.2/ZLM_Audio_Studio_AI_Setup_v0.6.2.exe)
 
 [English](#english) · [العربية](#arabic) · [Security](#security)
 
