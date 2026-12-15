@@ -19,6 +19,10 @@
 
 </div>
 
+![ZLM Audio Studio AI 0.6.2: three tracks in the timeline, with the AI separation, mixer, EQ and enhancement panels](docs/screenshots/studio-en.png)
+
+<sub>ZLM Audio Studio AI 0.6.2 with three synthetic demo tracks.</sub>
+
 ---
 
 <a id="english"></a>
@@ -91,6 +95,10 @@ Nothing is uploaded to any server.
 ### نظرة عامة
 برنامج ZLM Audio Studio AI محرر صوتي يعمل على جهازك دون أن يغيّر ملفاتك الأصلية. تستورد الصوت أو الفيديو، وتفصل الغناء
 عن الآلات بنماذج ذكاء اصطناعي تعمل محليًا، وتمزج بمؤثرات لحظية، ثم تصدّر بأحد عشر ملف تعريف. لا يُرفع أي صوت إلى أي خادم.
+
+![واجهة ZLM Audio Studio AI 0.6.2 باللغة العربية](docs/screenshots/studio-ar.png)
+
+<sub>الواجهة العربية في الإصدار 0.6.2 مع ثلاثة مسارات تجريبية مولّدة.</sub>
 
 ### المميزات
 
