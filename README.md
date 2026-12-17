@@ -13,7 +13,7 @@
 [![Windows](https://img.shields.io/badge/Windows-10_%7C_11_x64-0078D4?style=flat-square&logo=windows&logoColor=white)](#requirements)
 [![Updates](https://img.shields.io/badge/updates-signed_%2B_SHA--256-2EA44F?style=flat-square)](#security)
 
-[![Download for Windows](https://img.shields.io/badge/%E2%AC%87_Download_for_Windows-0.6.3-0A5C63?style=for-the-badge&logo=windows&logoColor=white&labelColor=0E7C86)](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/download/v0.6.3/ZLM_Audio_Studio_AI_Setup_v0.6.3.exe)
+[![Download for Windows](https://img.shields.io/badge/%E2%AC%87_Download_for_Windows-0.7.0-0A5C63?style=for-the-badge&logo=windows&logoColor=white&labelColor=0E7C86)](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/download/v0.7.0/ZLM_Audio_Studio_AI_Setup_v0.7.0.exe)
 
 [English](#english) · [العربية](#arabic) · [Security](#security)
 
@@ -49,7 +49,7 @@ Nothing is uploaded to any server.
 | **Safe updates** | Signed in-app updates with automatic rollback if a new version fails to start. |
 
 ### ⬇️ Install (new users)
-1. Download **ZLM_Audio_Studio_AI_Setup_v0.6.3.exe** with the button above.
+1. Download **ZLM_Audio_Studio_AI_Setup_v0.7.0.exe** with the button above.
 2. Run it. The setup downloads the components the studio needs (audio engine and libraries), so keep the
    internet connected. AI models are downloaded the first time you use each one.
 3. The setup is not code-signed yet, so Windows SmartScreen or your antivirus may ask before it runs. Check
@@ -115,7 +115,7 @@ Nothing is uploaded to any server.
 | **تحديثات آمنة** | تحديثات موقّعة من داخل التطبيق، مع رجوع تلقائي إذا لم يعمل الإصدار الجديد. |
 
 ### ⬇️ التثبيت للمستخدم الجديد
-1. نزّل الملف **ZLM_Audio_Studio_AI_Setup_v0.6.3.exe** من زر التنزيل أعلاه.
+1. نزّل الملف **ZLM_Audio_Studio_AI_Setup_v0.7.0.exe** من زر التنزيل أعلاه.
 2. شغّله. ينزّل المثبت المكونات التي يحتاجها الاستوديو من محرك صوت ومكتبات، فأبقِ الإنترنت متصلًا. أما نماذج الذكاء الاصطناعي فتُنزَّل عند أول استخدام لكل نموذج.
 3. المثبت غير موقّع رقميًا حتى الآن، لذلك قد يطلب SmartScreen أو برنامج الحماية تأكيدًا قبل تشغيله. طابق بصمته في [قسم الأمان](#security) بدل تعطيل الحماية.
 
@@ -154,7 +154,7 @@ Nothing is uploaded to any server.
 - **AI models** are checked against their known SHA-256 when downloaded, before they replace any file.
 - **Check a download yourself:** compare the result with the `.sha256` file attached to the release.
   ```powershell
-  Get-FileHash .\ZLM_Audio_Studio_AI_Setup_v0.6.3.exe -Algorithm SHA256
+  Get-FileHash .\ZLM_Audio_Studio_AI_Setup_v0.7.0.exe -Algorithm SHA256
   ```
 - **Report a vulnerability privately:** see the [security policy](https://github.com/z3yim/.github/blob/main/SECURITY.md).
 
