@@ -19,9 +19,9 @@
 
 </div>
 
-![ZLM Audio Studio AI 0.6.2: three tracks in the timeline, with the AI separation, mixer, EQ and enhancement panels](docs/screenshots/studio-en.png)
+![ZLM Audio Studio AI 0.7.2 in English with the dark Aurora Glass theme: four demo tracks on the timeline and the selected clip's panel](docs/screenshots/studio-en-dark.png)
 
-<sub>ZLM Audio Studio AI 0.6.2 with three synthetic demo tracks.</sub>
+<sub>ZLM Audio Studio AI 0.7.2, Aurora Glass dark theme, with four synthetic demo tracks.</sub>
 
 ---
 
@@ -34,18 +34,22 @@ ZLM Audio Studio AI is a local, non-destructive audio editor. Import audio or vi
 instruments with AI models that run on your own PC, mix with real-time effects and export with 11 profiles.
 Nothing is uploaded to any server.
 
+![ZLM Audio Studio AI 0.7.2 in English with the light Aurora Glass theme](docs/screenshots/studio-en-light.png)
+
+<sub>The light theme in 0.7.2, with the same synthetic demo tracks.</sub>
+
 ### Features
 
 | Feature | What it does |
 |---|---|
 | **Multi-track editing** | Split, trim, move between tracks, ripple delete, duplicate, snap, 30-step undo. Select many clips with the mouse and move, copy, group or split them together. |
-| **AI stem separation** | BS-RoFormer (vocals and instrumental), Demucs FT (4 stems) and Demucs (6 stems), locally on an NVIDIA GPU or the CPU. |
+| **AI stem separation** | BS-RoFormer (vocals and instrumental), Demucs FT (4 stems) and Demucs (6 stems), locally on an NVIDIA GPU or the CPU. When a separation finishes, the stems go straight to new tracks on the timeline. |
 | **AI clean-up** | Vocal de-reverb, vocal denoise, lead / backing vocal split, crowd removal. |
 | **Real-time mixing** | Per clip: gain, pan, bass, treble, 10-band EQ, compressor, fades. Master gain and peak limiter. Changes are heard while playing. |
 | **Advanced FX** | 3-band parametric EQ, noise gate, rhythmic gate, stutter, delay, room reverb, spectrum analyser. |
 | **Export** | WAV 16/24/32-float, FLAC, MP3, AAC, ALAC, AIFF, OGG and Opus, 44.1–192 kHz: the full mix, a clip, a track or every clip. |
-| **Projects and recovery** | `.zlmaudio` projects that relink moved files, auto-save every 15 seconds and session recovery. |
-| **Interface** | Arabic and English, dark and light, Windows display scaling. |
+| **Projects and recovery** | `.zlmaudio` projects that relink moved files, auto-save every 15 seconds and session recovery. Media on another computer is opened only after you agree. Temporary stems that no saved project uses are cleaned up automatically. |
+| **Interface** | Aurora Glass design in dark and light, Arabic (right to left) and English, menus with icon, name and shortcut columns, Windows display scaling. |
 | **Safe updates** | Signed in-app updates with automatic rollback if a new version fails to start. |
 
 ### ⬇️ Install (new users)
@@ -96,22 +100,24 @@ Nothing is uploaded to any server.
 برنامج ZLM Audio Studio AI محرر صوتي يعمل على جهازك دون أن يغيّر ملفاتك الأصلية. تستورد الصوت أو الفيديو، وتفصل الغناء
 عن الآلات بنماذج ذكاء اصطناعي تعمل محليًا، وتمزج بمؤثرات لحظية، ثم تصدّر بأحد عشر ملف تعريف. لا يُرفع أي صوت إلى أي خادم.
 
-![واجهة ZLM Audio Studio AI 0.6.2 باللغة العربية](docs/screenshots/studio-ar.png)
+| الثيم الداكن | الثيم الفاتح |
+|---|---|
+| ![واجهة ZLM Audio Studio AI 0.7.2 العربية بتصميم Aurora Glass الداكن](docs/screenshots/studio-ar-dark.png) | ![واجهة ZLM Audio Studio AI 0.7.2 العربية بتصميم Aurora Glass الفاتح](docs/screenshots/studio-ar-light.png) |
 
-<sub>الواجهة العربية في الإصدار 0.6.2 مع ثلاثة مسارات تجريبية مولّدة.</sub>
+<sub>الواجهة العربية في الإصدار 0.7.2 بتصميم Aurora Glass، مع أربعة مسارات تجريبية مولّدة.</sub>
 
 ### المميزات
 
 | الميزة | ما تقدمه |
 |---|---|
 | **تحرير متعدد المسارات** | تقسيم وقص ونقل بين المسارات وحذف مع إغلاق الفراغ وتكرار ومحاذاة وتراجع حتى 30 خطوة. تحديد عدة مقاطع بالماوس ونقلها أو نسخها أو تجميعها أو تقسيمها معًا. |
-| **فصل المصادر بالذكاء الاصطناعي** | نماذج BS-RoFormer (الصوت والموسيقى) وDemucs FT بأربعة مسارات وDemucs بستة مسارات، على كرت NVIDIA أو على المعالج. |
+| **فصل المصادر بالذكاء الاصطناعي** | نماذج BS-RoFormer (الصوت والموسيقى) وDemucs FT بأربعة مسارات وDemucs بستة مسارات، على كرت NVIDIA أو على المعالج. وعند انتهاء الفصل تنتقل المسارات مباشرة إلى مسارات جديدة على الخط الزمني. |
 | **تنظيف الصوت** | إزالة صدى الغناء وتقليل ضوضائه، وفصل الغناء الرئيسي عن المساند، وفصل صوت الجمهور. |
 | **مكساج لحظي** | لكل مقطع: مستوى الصوت والتوزيع والجهير والحدة ومعادل بعشرة نطاقات وكومبريسور وتلاشٍ. ومستوى رئيسي ومحدِّد للذروة. التعديلات تُسمع أثناء التشغيل. |
 | **مؤثرات متقدمة** | معادل بارامتري بثلاثة نطاقات وبوابة ضوضاء وبوابة إيقاعية وتقطيع وصدى وتردد غرفة ومحلل طيف. |
 | **التصدير** | أحد عشر ملف تعريف بين WAV وFLAC وMP3 وAAC وALAC وAIFF وOGG وOpus، من 44.1 حتى 192 كيلوهرتز: المكساج كاملًا أو مقطع أو مسار أو كل مقطع منفردًا. |
-| **المشاريع والاستعادة** | ملفات مشاريع `.zlmaudio` تعيد ربط الملفات المنقولة، وحفظ تلقائي كل 15 ثانية، واستعادة الجلسة. |
-| **الواجهة** | عربية وإنجليزية، داكنة وفاتحة، وتدعم تكبير شاشة Windows. |
+| **المشاريع والاستعادة** | ملفات مشاريع `.zlmaudio` تعيد ربط الملفات المنقولة، وحفظ تلقائي كل 15 ثانية، واستعادة الجلسة. ولا تُفتح ملفات على جهاز آخر إلا بعد موافقتك، وتُنظَّف تلقائيًا المسارات المؤقتة التي لا يستخدمها أي مشروع محفوظ. |
+| **الواجهة** | تصميم Aurora Glass بالثيمين الداكن والفاتح، عربية من اليمين إلى اليسار وإنجليزية، وقوائم بأعمدة للأيقونة والاسم والاختصار، وتدعم تكبير شاشة Windows. |
 | **تحديثات آمنة** | تحديثات موقّعة من داخل التطبيق، مع رجوع تلقائي إذا لم يعمل الإصدار الجديد. |
 
 ### ⬇️ التثبيت للمستخدم الجديد
