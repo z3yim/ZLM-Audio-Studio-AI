@@ -80,6 +80,7 @@ Nothing is uploaded to any server.
 - All audio processing, AI included, runs on your PC; no audio is uploaded.
 - No account and no telemetry.
 - The network is used only for installation, the model downloads you start and update checks.
+- Full text: [Privacy Policy](https://z3yim.github.io/zlm-audio-studio-ai/privacy-policy.html#en), the same as inside the app.
 
 <a id="license"></a>
 
@@ -144,6 +145,7 @@ Nothing is uploaded to any server.
 - كل معالجة الصوت، ومنها الذكاء الاصطناعي، تتم على جهازك، ولا يُرفع أي صوت.
 - لا حساب ولا قياس استخدام.
 - يُستخدم الإنترنت فقط للتثبيت وتنزيل النماذج التي تطلبها والتحقق من التحديثات.
+- النص الكامل: [سياسة الخصوصية](https://z3yim.github.io/zlm-audio-studio-ai/privacy-policy.html#ar)، وهو نفسه داخل التطبيق.
 
 ### ⚖️ الترخيص والحقوق
 - **برنامج ZLM Audio Studio AI:** جميع الحقوق محفوظة لـ ZLM Software ‏© 2026.
