@@ -13,7 +13,7 @@
 [![Windows](https://img.shields.io/badge/Windows-10_%7C_11_x64-0078D4?style=flat-square&logo=windows&logoColor=white)](#requirements)
 [![Updates](https://img.shields.io/badge/updates-signed_%2B_SHA--256-2EA44F?style=flat-square)](#security)
 
-[![Download for Windows](https://img.shields.io/badge/%E2%AC%87_Download_for_Windows-0.7.2-0A5C63?style=for-the-badge&logo=windows&logoColor=white&labelColor=0E7C86)](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/download/v0.7.2/ZLM_Audio_Studio_AI_Setup_v0.7.2.exe)
+[![Download for Windows](https://img.shields.io/badge/%E2%AC%87_Download_for_Windows-0.8.0-0A5C63?style=for-the-badge&logo=windows&logoColor=white&labelColor=0E7C86)](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/download/v0.8.0/ZLM_Audio_Studio_AI_Setup_v0.8.0.exe)
 
 [English](#english) · [العربية](#arabic) · [Security](#security)
 
@@ -43,7 +43,7 @@ Nothing is uploaded to any server.
 | Feature | What it does |
 |---|---|
 | **Multi-track editing** | Split, trim, move between tracks, ripple delete, duplicate, snap, 30-step undo. Select many clips with the mouse and move, copy, group or split them together. |
-| **AI stem separation** | BS-RoFormer (vocals and instrumental), Demucs FT (4 stems) and Demucs (6 stems), locally on an NVIDIA GPU or the CPU. When a separation finishes, the stems go straight to new tracks on the timeline. |
+| **AI stem separation** | BS-RoFormer (vocals and instrumental, the default), Stem Fission by Meta (vocals and instrumental), Demucs FT (4 stems) and Demucs (6 stems), locally on the graphics card or the CPU. When a separation finishes, the stems go straight to new tracks on the timeline. |
 | **AI clean-up** | Vocal de-reverb, vocal denoise, lead / backing vocal split, crowd removal. |
 | **Real-time mixing** | Per clip: gain, pan, bass, treble, 10-band EQ, compressor, fades. Master gain and peak limiter. Changes are heard while playing. |
 | **Advanced FX** | 3-band parametric EQ, noise gate, rhythmic gate, stutter, delay, room reverb, spectrum analyser. |
@@ -53,7 +53,7 @@ Nothing is uploaded to any server.
 | **Safe updates** | Signed in-app updates with automatic rollback if a new version fails to start. |
 
 ### ⬇️ Install (new users)
-1. Download **ZLM_Audio_Studio_AI_Setup_v0.7.2.exe** with the button above.
+1. Download **ZLM_Audio_Studio_AI_Setup_v0.8.0.exe** with the button above.
 2. Run it. The setup downloads the components the studio needs (audio engine and libraries), so keep the
    internet connected. AI models are downloaded the first time you use each one.
 3. The setup is not code-signed yet, so Windows SmartScreen or your antivirus may ask before it runs. Check
@@ -62,7 +62,8 @@ Nothing is uploaded to any server.
 ### 🔄 Update (existing users)
 - In the app: **Help › Check for updates**, then accept the new version.
 - Your projects, settings, AI models and libraries are kept, and the previous version stays as a backup for
-  automatic rollback. No reinstall is needed.
+  automatic rollback. No reinstall is needed, except once if you chose your own installation folder: then run the
+  new setup, which moves the app to a protected folder after you agree.
 
 <a id="requirements"></a>
 
@@ -71,8 +72,8 @@ Nothing is uploaded to any server.
 | | |
 |---|---|
 | **System** | Windows 10 or 11, 64-bit |
-| **AI separation** | NVIDIA GPU with CUDA recommended; the CPU works, more slowly |
-| **Disk** | several GB for the audio engine, libraries and AI models |
+| **AI separation** | NVIDIA GPU with CUDA recommended; the CPU works, more slowly. Stem Fission uses a DirectX 12 card (tested on an RTX 4070 Ti) or the CPU with about 4.5 GB of free memory |
+| **Disk** | several GB for the audio engine, libraries and AI models; Stem Fission is a separate 1.77 GB download the app asks about first |
 | **Network** | needed for installation, model downloads and update checks; editing works offline |
 
 ### Privacy
@@ -85,7 +86,8 @@ Nothing is uploaded to any server.
 ### ⚖️ License and credits
 - **ZLM Audio Studio AI:** © 2026 ZLM Software. All rights reserved.
 - **Third-party components:** stem separation uses [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator)
-  and models from the Ultimate Vocal Remover community, under their own licences. FFmpeg, Python, PySide6 and
+  and models from the Ultimate Vocal Remover community, under their own licences. The Stem Fission engine uses
+  [Stem Fission v1-Small](https://huggingface.co/facebook/stem-fission) by Meta (MIT), ONNX Runtime (MIT) and Microsoft DirectML. FFmpeg, Python, PySide6 and
   PyTorch are used under their own licences.
 
 ---
@@ -111,7 +113,7 @@ Nothing is uploaded to any server.
 | الميزة | ما تقدمه |
 |---|---|
 | **تحرير متعدد المسارات** | تقسيم وقص ونقل بين المسارات وحذف مع إغلاق الفراغ وتكرار ومحاذاة وتراجع حتى 30 خطوة. تحديد عدة مقاطع بالماوس ونقلها أو نسخها أو تجميعها أو تقسيمها معًا. |
-| **فصل المصادر بالذكاء الاصطناعي** | نماذج BS-RoFormer (الصوت والموسيقى) وDemucs FT بأربعة مسارات وDemucs بستة مسارات، على كرت NVIDIA أو على المعالج. وعند انتهاء الفصل تنتقل المسارات مباشرة إلى مسارات جديدة على الخط الزمني. |
+| **فصل المصادر بالذكاء الاصطناعي** | نماذج BS-RoFormer (الغناء والموسيقى، وهو الافتراضي) وStem Fission من Meta (الغناء والموسيقى) وDemucs FT بأربعة مسارات وDemucs بستة مسارات، على كرت الشاشة أو على المعالج. وعند انتهاء الفصل تنتقل المسارات مباشرة إلى مسارات جديدة على الخط الزمني. |
 | **تنظيف الصوت** | إزالة صدى الغناء وتقليل ضوضائه، وفصل الغناء الرئيسي عن المساند، وفصل صوت الجمهور. |
 | **مكساج لحظي** | لكل مقطع: مستوى الصوت والتوزيع والجهير والحدة ومعادل بعشرة نطاقات وكومبريسور وتلاشٍ. ومستوى رئيسي ومحدِّد للذروة. التعديلات تُسمع أثناء التشغيل. |
 | **مؤثرات متقدمة** | معادل بارامتري بثلاثة نطاقات وبوابة ضوضاء وبوابة إيقاعية وتقطيع وصدى وتردد غرفة ومحلل طيف. |
@@ -121,21 +123,21 @@ Nothing is uploaded to any server.
 | **تحديثات آمنة** | تحديثات موقّعة من داخل التطبيق، مع رجوع تلقائي إذا لم يعمل الإصدار الجديد. |
 
 ### ⬇️ التثبيت للمستخدم الجديد
-1. نزّل الملف **ZLM_Audio_Studio_AI_Setup_v0.7.2.exe** من زر التنزيل أعلاه.
+1. نزّل الملف **ZLM_Audio_Studio_AI_Setup_v0.8.0.exe** من زر التنزيل أعلاه.
 2. شغّله. ينزّل المثبت المكونات التي يحتاجها الاستوديو من محرك صوت ومكتبات، فأبقِ الإنترنت متصلًا. أما نماذج الذكاء الاصطناعي فتُنزَّل عند أول استخدام لكل نموذج.
 3. المثبت غير موقّع رقميًا حتى الآن، لذلك قد يطلب SmartScreen أو برنامج الحماية تأكيدًا قبل تشغيله. طابق بصمته في [قسم الأمان](#security) بدل تعطيل الحماية.
 
 ### 🔄 التحديث للمستخدم الحالي
 - من داخل التطبيق: **Help ‹ Check for updates** ثم وافق على الإصدار الجديد.
-- تبقى مشاريعك وإعداداتك ونماذج الذكاء الاصطناعي والمكتبات كما هي، ويبقى الإصدار السابق نسخةً احتياطية للرجوع التلقائي. لا حاجة لإعادة التثبيت.
+- تبقى مشاريعك وإعداداتك ونماذج الذكاء الاصطناعي والمكتبات كما هي، ويبقى الإصدار السابق نسخةً احتياطية للرجوع التلقائي. لا حاجة لإعادة التثبيت، إلا مرة واحدة إذا كنت قد اخترت مجلد التثبيت بنفسك: شغّل المثبت الجديد، فينقل التطبيق إلى مجلد محمي بعد موافقتك.
 
 ### 📋 المتطلبات
 
 | | |
 |---|---|
 | **النظام** | ويندوز 10 أو 11 بنظام 64 بت |
-| **فصل المصادر** | يُفضَّل كرت NVIDIA يدعم CUDA، ويعمل على المعالج بسرعة أقل |
-| **المساحة** | عدة غيغابايت لمحرك الصوت والمكتبات والنماذج |
+| **فصل المصادر** | يُفضَّل كرت NVIDIA يدعم CUDA، ويعمل على المعالج بسرعة أقل. ويستعمل Stem Fission كرتًا يدعم DirectX 12 (جُرّب على RTX 4070 Ti) أو المعالج مع نحو 4.5 غيغابايت من الذاكرة الفارغة |
+| **المساحة** | عدة غيغابايت لمحرك الصوت والمكتبات والنماذج، وStem Fission تنزيل منفصل بحجم 1.77 غيغابايت يسألك التطبيق عنه أولًا |
 | **الإنترنت** | للتثبيت وتنزيل النماذج والتحقق من التحديثات، والتحرير يعمل دون اتصال |
 
 ### الخصوصية
@@ -145,7 +147,7 @@ Nothing is uploaded to any server.
 
 ### ⚖️ الترخيص والحقوق
 - **برنامج ZLM Audio Studio AI:** جميع الحقوق محفوظة لـ ZLM Software ‏© 2026.
-- **المكونات الخارجية:** يعتمد فصل المصادر على مكتبة python-audio-separator ونماذج مجتمع Ultimate Vocal Remover، ولكلٍّ منها ترخيصه. وتُستخدم FFmpeg وPython وPySide6 وPyTorch وفق تراخيصها.
+- **المكونات الخارجية:** يعتمد فصل المصادر على مكتبة python-audio-separator ونماذج مجتمع Ultimate Vocal Remover، ولكلٍّ منها ترخيصه. ويستعمل محرك Stem Fission نموذج Stem Fission v1-Small من Meta ‏(MIT) وONNX Runtime ‏(MIT) وMicrosoft DirectML. وتُستخدم FFmpeg وPython وPySide6 وPyTorch وفق تراخيصها.
 
 </div>
 
@@ -160,7 +162,7 @@ Nothing is uploaded to any server.
 - **AI models** are checked against their known SHA-256 when downloaded, before they replace any file.
 - **Check a download yourself:** compare the result with the `.sha256` file attached to the release.
   ```powershell
-  Get-FileHash .\ZLM_Audio_Studio_AI_Setup_v0.7.2.exe -Algorithm SHA256
+  Get-FileHash .\ZLM_Audio_Studio_AI_Setup_v0.8.0.exe -Algorithm SHA256
   ```
 - **Report a vulnerability privately:** see the [security policy](https://github.com/z3yim/.github/blob/main/SECURITY.md).
 
